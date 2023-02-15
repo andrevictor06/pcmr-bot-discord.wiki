@@ -1,1 +1,5 @@
-Welcome to the pcmr-bot-discord wiki!
+# Introdução
+[PC Master Race](https://github.com/andrevictor06/pcmr-bot-discord) feito com múltiplos propósitos.
+
+# Getting started
+
